@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Star</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>My Star</h1>
+  <p class="sub">Model evidence for your star's mass. <span class="srcname"></span></p>
+  <p class="printname">Name: ______________________________</p>
+</header>
+
+<main>
+<section id="s-choose" class="card">
+  <h2>1. Choose your star</h2>
+  <label for="mass">Starting mass (M☉)</label>
+  <select id="mass"><option value="">Choose a mass…</option></select>
+  <p class="printmass" id="printmass"></p>
+  <p class="howto">Choose the mass you were given. Your typed values stay on this computer only.</p>
+</section>
+
+<div id="after-choose" hidden>
+<div class="grid2">
+<section id="s-ms" class="card">
+  <h2>2. Main sequence (Phases 1 and 2)</h2>
+  <p class="howto">Type your own calculated or predicted values first. Then press Reveal to see the model's values.</p>
+  <table class="pred">
+    <thead><tr><th>Quantity</th><th>Your value</th><th class="mcol">Model value</th></tr></thead>
+    <tbody>
+      <tr data-q="L"><td><label for="in-L">Main-sequence luminosity (L☉)</label></td>
+        <td><input id="in-L" inputmode="decimal" autocomplete="off"></td><td class="mcol model" id="m-L"></td></tr>
+      <tr data-q="T"><td><label for="in-T">Main-sequence surface temperature (K)</label></td>
+        <td><input id="in-T" inputmode="decimal" autocomplete="off"></td><td class="mcol model" id="m-T"></td></tr>
+      <tr data-q="life"><td><label for="in-life">Main-sequence lifetime (years)</label></td>
+        <td><input id="in-life" inputmode="decimal" autocomplete="off"></td><td class="mcol model" id="m-life"></td></tr>
+    </tbody>
+  </table>
+  <p class="howto small">You can type numbers like 12000, 12,000, 1.2e4 or 1.2 × 10^4.</p>
+  <button id="reveal" disabled>Reveal model values</button>
+  <div id="ms-msgs"></div>
+</section>
+
+<section id="s-hr" class="card">
+  <h2>3. H-R diagram</h2>
+  <div id="hr1" class="hr"></div>
+  <div class="hrcontrols">
+    <label><input type="checkbox" id="showtrack" disabled> Show full track</label>
+    <span class="howto small" id="trackhint">Available after you reveal the main-sequence values.</span>
+  </div>
+</section>
+</div>
+
+<section id="s-stages" class="card">
+  <h2>4. Stage table (Phase 3)</h2>
+  <div id="zone-step">
+    <label for="zoneguess">After the main sequence, which zone of the H-R diagram do you think your star passes through?</label>
+    <input id="zoneguess" type="text" autocomplete="off" disabled>
+    <button id="showstages" disabled>Show stage table</button>
+    <p class="howto small" id="zonehint">Available after you reveal the main-sequence values.</p>
+  </div>
+  <p class="yourzone" id="yourzone" hidden></p>
+  <div id="stagetable"></div>
+</section>
+
+<section id="s-compare" class="card" hidden>
+  <h2>5. Compare two stars</h2>
+  <label for="mass2">Second star's starting mass (M☉)</label>
+  <select id="mass2"><option value="">Choose a mass…</option></select>
+  <div id="compare-body" hidden>
+    <div id="hr2" class="hr"></div>
+    <div class="grid2" id="compare-tables"></div>
+  </div>
+</section>
+
+<section id="s-cite" class="card">
+  <h2>6. Citing this source</h2>
+  <p class="howto">Each copy button copies one line for your phase table: the mass, the quantity or stage, and the value with units.</p>
+  <p class="ref" id="fullref"></p>
+  <button id="printbtn">Print view</button>
+</section>
+</div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data/tracks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
