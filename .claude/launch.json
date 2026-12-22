@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"mystar","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","8765","--directory","/Users/jbuchanan/Documents/GitHub/jupyterlite/mystar"],"port":8765}]}
