@@ -1,37 +1,31 @@
-# JupyterLite Demo
+# Astronomy notebooks
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+Python notebooks for GCSC Astronomy that run in your web browser. There is nothing to install and no account to make.
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+**Open the notebooks:** https://buchanangcsc.github.io/jupyterlite/lab/index.html
 
-## ✨ Try it in your browser ✨
+## Notebooks
 
-➡️ **https://jupyterlite.github.io/demo**
+Everything for class is in the `Astronomy` folder.
 
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
+| Folder | What it covers |
+|---|---|
+| `Unit1_Python_Basics` | Four notebooks: an introduction to Python, light travel time, solar power on a Mars spacecraft, and graphing planet data |
+| `Stars_HR_Diagram` | Properties of over 100,000 stars |
+| `Clusters` | The Pleiades and M67 star clusters on the H-R diagram |
 
-## Requirements
+## Saving your work
 
-JupyterLite is being tested against modern web browsers:
+Your changes are saved only in the browser you are using. They won't appear on another computer, and clearing your browser data deletes them. To keep a copy, choose **File > Download**.
 
-- Firefox 90+
-- Chromium 89+
+## For teachers
 
-## Deploy your JupyterLite website on GitHub Pages
+- `content/` holds everything students see. Pushing a change to `main` rebuilds the site in a few minutes.
+- This README is also copied into the site, so students can open it there.
+- `tools/clusters/` holds the scripts and sources for the star cluster data.
+- `content/validation.ipynb` checks the physics in the [exoplanet tools](https://github.com/BuchananGCSC/exoplanet-tools).
+- `content/pyodide/` and `content/data/` are examples from the original JupyterLite demo.
 
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
+This repo is public. Don't add answer keys or student data.
 
-## Further Information and Updates
-
-For more info, keep an eye on the JupyterLite documentation:
-
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
-
-This template provides the Pyodide kernel (`jupyterlite-pyodide-kernel`), the JavaScript kernel (`jupyterlite-javascript-kernel`), and the p5 kernel (`jupyterlite-p5-kernel`), along with other
-optional utilities and extensions to make the JupyterLite experience more enjoyable. See the
-[`requirements.txt` file](requirements.txt) for a list of all the dependencies provided.
-
-For a template based on the Xeus kernel, see the [`jupyterlite/xeus-python-demo` repository](https://github.com/jupyterlite/xeus-python-demo)
-
-
+Built with [JupyterLite](https://jupyterlite.readthedocs.io/), from its demo template.
